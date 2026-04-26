@@ -56,14 +56,6 @@ export default function Home() {
         }
     };
 
-    if (loading) {
-        return (
-            <div className="loading">
-                <div className="loader"></div>
-                <p>Carregando campeões...</p>
-            </div>
-        );
-    }
 
     return (
         <div className="container">
